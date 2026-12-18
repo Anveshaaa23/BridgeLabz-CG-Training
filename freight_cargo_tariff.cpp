@@ -7,10 +7,8 @@ int main() {
     char zone;
     double weight, rate;
     string hazardous, priority;
-
     cin >> zone >> weight >> hazardous >> priority;
 
-    // Select the rate for the destination zone.
     if (zone == 'N') {
         rate = 12;
     } else if (zone == 'S') {
@@ -31,17 +29,14 @@ int main() {
     if (weight > 50) {
         heavyFee = baseCharge * 0.10;
     }
-
     if (hazardous == "Yes") {
         hazardFee = 500;
     }
-
-    // Apply the priority multiplier after adding the surcharges.
+    
     double total = baseCharge + heavyFee + hazardFee;
     if (priority == "Yes") {
         total = total * 1.25;
     }
-
     cout << fixed << setprecision(2);
     cout << "Zone Base Charge  : Rs " << baseCharge << endl;
     cout << "Heavy Fee (10%)   : Rs " << heavyFee << endl;
