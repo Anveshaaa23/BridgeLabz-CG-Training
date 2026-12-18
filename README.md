@@ -73,3 +73,25 @@ This program calculates the next calendar date, accounting for month lengths, le
 ```text
 Next Date: 29-02-2024
 ```
+
+# Clock Angle Between Hour and Minute Hands
+
+This program calculates the positions of the hour and minute hands and reports the smaller angle between them in degrees.
+
+## Concepts Used
+
+- Variables and arithmetic operations
+- Modulo operator and if conditions
+- Decimal formatting using `fixed` and `setprecision(2)`
+
+## Sample Input
+
+```text
+3:30
+```
+
+## Sample Output
+
+```text
+Smaller Angle: 75.00 degrees
+```
