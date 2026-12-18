@@ -51,3 +51,25 @@ Heavy Fee (10%)   : Rs 108.00
 Hazard Escort Fee : Rs 500.00
 Priority Total    : Rs 2110.00
 ```
+
+# Calendar Next-Day Date Rollover Calculator
+
+This program calculates the next calendar date, accounting for month lengths, leap years and year rollover.
+
+## Concepts Used
+
+- Variables and if-else conditions
+- Modulo and logical operators
+- Date formatting using `setw` and `setfill`
+
+## Sample Input
+
+```text
+28-02-2024
+```
+
+## Sample Output
+
+```text
+Next Date: 29-02-2024
+```
