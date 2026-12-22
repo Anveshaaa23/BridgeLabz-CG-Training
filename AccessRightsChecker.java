@@ -15,7 +15,7 @@ public class AccessRightsChecker {
         int code = sc.nextInt();
         System.out.println("Code " + code + " -> View: " + ((code & 1) != 0 ? "Yes" : "No") + " | Edit: " + ((code & 2) != 0 ? "Yes" : "No") + " | Delete: " + ((code & 4) != 0 ? "Yes" : "No"));
         sc.close();
-
+        
     }
 
 }
